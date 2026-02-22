@@ -1,0 +1,27 @@
+[package]
+name = "sf-minifier"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bus = "2.4.1"
+eframe = "0.33.3"
+egui = "0.33.3"
+egui-phosphor = { version = "0.11.0" }
+egui_tabs = { git = "https://github.com/MasterDingo/egui-tabs" }
+itertools = "0.14.0"
+paste = "1.0"
+rfd = "0.17.2"
+rustysynth = { git = "https://github.com/MasterDingo/rustysynth" }
+strum_macros = "0.26"
+tinyaudio = "2.0.0"
+
+[profile.release]
+opt-level = 3
+debug = false
+strip = "symbols"
+# overflow-checks = false
+lto = true
+# codegen-units = 16
+panic = 'unwind'
+incremental = false
